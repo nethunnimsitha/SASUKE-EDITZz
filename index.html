@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SASUKE EDITZ – Join the Club</title>
+<meta name="claude:search" content="Registration page for SASUKE EDITZ, a video editing club run by Nethun. Visitors fill in a join form with name, age, email, school, district, city, phone and WhatsApp numbers and social links. Dark black and red design, similar to an anime fan club sign-up page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#07070a;--card:#101015;--line:#25252e;--text:#f4f4f6;--mute:#9a9aa8;--red:#e11d2e;--red2:#ff4757;--blue:#3b82f6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07070a;--card:#101015;--text:#f4f4f6}}
+:root[data-theme="dark"]{--bg:#07070a}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;
+background-image:radial-gradient(900px 500px at 85% -10%,rgba(225,29,46,.28),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(59,130,246,.18),transparent 60%)}
+.wrap{max-width:720px;margin:0 auto;padding:28px 18px 60px}
+header{text-align:center;padding:26px 0 8px}
+.by{font-size:12px;letter-spacing:.42em;color:var(--red2);font-weight:700;text-transform:uppercase}
+.by b{color:var(--text)}
+.logo{display:block;width:min(78%,330px);margin:14px auto 0;filter:drop-shadow(0 0 18px rgba(225,29,46,.45))}
+.edit{margin-top:8px;font-size:clamp(26px,7vw,40px);font-weight:800;letter-spacing:.34em;color:var(--red2);padding-left:.34em}
+.tag{color:var(--mute);margin:14px auto 0;max-width:460px;font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 18px;margin-top:26px}
+.card h2{margin:0 0 4px;font-size:20px}
+.card p.sub{margin:0 0 18px;color:var(--mute);font-size:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+label{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+label i{color:var(--red2);font-style:normal}
+input,select,textarea{width:100%;background:#0a0a0e;border:1px solid var(--line);border-radius:12px;color:var(--text);padding:13px 14px;font:inherit;font-size:16px;outline:none;transition:.15s}
+textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(225,29,46,.22)}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#9a9aa8 50%),linear-gradient(135deg,#9a9aa8 50%,transparent 50%);background-position:calc(100% - 20px) 52%,calc(100% - 14px) 52%;background-size:6px 6px;background-repeat:no-repeat}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:14px;padding:15px 18px;font:inherit;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;color:#fff;background:linear-gradient(135deg,var(--red),#a30f1d);box-shadow:0 8px 26px rgba(225,29,46,.35)}
+.btn.alt{background:#17171e;border:1px solid var(--line);box-shadow:none}
+.btn:active{transform:scale(.99)}
+.note{font-size:12px;color:var(--mute);margin-top:10px;text-align:center}
+#done{display:none}
+#done pre{white-space:pre-wrap;word-break:break-word;background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:14px;font:13px/1.55 ui-monospace,Menlo,Consolas,monospace;color:#d8d8e0;margin:14px 0}
+.stack{display:grid;gap:10px}
+.social{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.s{display:flex;align-items:center;gap:10px;padding:14px;border-radius:14px;background:#0a0a0e;border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:600;font-size:14px;min-width:0}
+.s span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.s:hover{border-color:var(--red)}
+.s svg{flex:none;width:22px;height:22px}
+footer{text-align:center;color:var(--mute);font-size:12px;margin-top:30px}
+footer b{color:var(--red2)}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.social{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="by">by <b>NETHUN</b></div>
+  <img class="logo" alt="SASUKE" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAdMAAABTCAYAAADEOe3BAAAX00lEQVR42u2deZgVxbXAfwPDsCsgCMjiEnEjLqCiBHFF4wKK4q4xGnF5RhMNCGrMMxrjlih5+kWMuIKKGrdo1PhUfCKoyBL3XR+yCAQEZJdl5v1xzjxwwjC3T3f17Tt9ft93vxmYW93VVdV1qk6dpayqqgrHcRzHcew08CZwHMdxHBemjuM4juPC1HEcx3FcmDqO4ziOC1PHcRzHcVyYOo7jOI4LU8dxHMcpTcq9CUy0AnYGGgHbAG2BNUAV0Bz4FvgCWAB8BSz0JisZWgNbA5tpv7YFmgHrgLX6mQvMAGZrHzuO48LUKYCtgL2AY4GBKkyjMhJ4BfirN2em2ALYHzge+LH+OwpVwBPAGOAFYJU3qePkjzKPgFQr3YH+wJE62SbFKuBhFarPZbwNmgN3Arur0Fitu3H0ZyWwTHdu5UCZPt9MYJB+P4tsDxwMnA701OdMgjXA34C7gX8Eqvsg4AJgywK+WwlM1O+HZF/gcqAL0FT/bwVQob+v22DMNAA+Ba4C3o54n8uBQ4GOwFKgiY459GfVBgscgKeBKwM/+0DgQqCzPnNzbfflQGOtV6XWqVyff42+G8uB44BvNnH9LsDt+rOJtuUavVZlkd+jKqAh8J3WpaHOBV8CPwf+14VpvukAjNKXtnHA+6wFJgFn6ODLIpcD18Uoe0PGnmdb4ArgtA0m/VCMB84GPk/4us/qAi/qmJ4X8FnH6MIkCjfoGIm6WImqTesCzAr03McAT8W8xtnAPZv4+wBdFJQatwG/yJPgcAOk7zNcV839AwtSdFLoA7wPXK0ruixRARwRo/wVulLNCqfr4mVwCoIU1WZ8Bvwn0D7B67YylGkZ+Fm3NJRpZ3xnLNqCUP0bV5B+CzxZx3ealOhcunnehIcLU6E7onK9IYWJpyZNdcJ9DtguQ22yE6ICtdIS6JWB52gPPK67p3ZFuP/VwDO6K06CdRl8f5YbyqxNqW6NAlyzN/FtH6YiRoyL6ukc3ZSc4cJUXrbHY+7CkuAA5HyrdUbaZT/inyWeUeRnKEeMg44rcj32Rqy7dy7S/atSaOes1amapM8VuwFjjbvxaj7T+WZOEeqfFuvIGXkXpjsh5yk7ZqQ+1Wdb3TNQlyEJXGOfIi4OdgQmAD/KSN+WAe8hqn2ndOeLtxDXKSufICri+fW8rZrkbXDkXZjeFHOFGWqnfB/RXTSSpDfJqJx7EE9VbKUC+K0K8yzRELgX27mnU1z2B16M2XfTdHE3NwftVZm3AZJnYToUsZTLIntp/YrFVQle66Qi1P8s4OSM9m034M8um0qK1sBjiPuLla8R69+8BHBZnbdBkldhuidi9JNlLgOOKsJ9OyPnt0nxU8IYgdRGyyIvRArhVOBcl1ElQS/EXzKO8donukCelaN2a+HCNB/8mvStdi3cgYS1S5N+JHveUQGcl2L9r0GCMmSdYUAbl1WZpifwCPHcPCYDh1OYsVF94lsXpvWfZsiZYBy+Ai4GfogYltT8bKs7j9nEs2rrTHQH/biEuN+FKdW9IXBRzGssUIHcXRcCNft2M10cfEI8i9QfkF1VtCP98woSe9vKIsRqd3rO2m4dYrGcK/IYm3cgYjVrYQJwLfBSHUJyOhJFaRRyfjcU2MV4z/OR8INp0IkwLkKddOHxfgq7amugiInArYib1Kb6dikSYvFO4ETgUkSFZ+FkJFScky166TiIoxWaAhzNpkMFhuJz4HnCu6es3UCGVG6w4FwC3OjCNB8vioXRSOivqM7m9yIO3k8DBxnuewDin/hRCm1zMGHOOlogMWVDC9NjjOUeAM40TD6PIhaeY7Cdb/dFLI4nufzKDDurII1jbDRNBWmxVLtTyFkovyyQRzWv5ZzqY+Sc1Rq1ZRkSD/Y9Y/mDUmqbXwbeNYbG4k40Azm/tK7iFyEGRbON5Y/2aSgoUVTx3YHXiW+1ezz5OyN1YZrDZ7a8KKOIb4k3B1ERWzg+hXbZA7FyDsV+hA+XaBGmYxOY+JaoQLVwOk5IClX774Ok0GsVc0fYk5xlS3HyK0w7Gco8mNC9HwU+NJTrm0K7XJLCPS4IPJYtVpfPJHT/8YgvYlS64la9ISlEm7Q18Hfj3FDNZ0jYynne5C5M80KzIrfTMEOZcsLGdW1Bsr6ltTEk4LUrsLn0VCRYhz8Zy+2DE4rv6vj7HsAHQNuYgnRfJI+v48I0N1gyXHRM8P7PGuuwV8A22T/mqjwKodSaldjSbbVNsA4fIQHts6h5yCubMrLcF7GUj5PQYTxwCPmJbOS4MP1/LHExk04lNtVQZreAbXIc0S27q4yLgosCPcNq44S2Q4J1WIgYq0VlV5+KglGbtqI98N/ES3IxF7Egz9qO1LOBeaOnwgJDmeuBrRKsg8WhuXPAMXCoodw9iLtPVLYjudyeNbFEXfkPJF5uUiwylGmHE4qNGSD1Rty04kRB+wKx/l3sTezkVZh+bSjTCrHoLUuoDlMMZVYEao9DESMYywLjb4ZybQmn1rQ4yHfShUFS8YPHp7QIcAqj5pnp7ohqN456fzJwINlV7frOtAjkMWjDON2NRH32I5HIRj0SeInu0Em3LqOiKq3nYkQlFYJrDGVe1pX5HES9GtWI51wkCEbS3AecYyi3H+In2g94N2YdRiE5L7sW0C7r9PMMTig2PA/tDPwP8dxfliLZptxq18m9MH0OCaJgeaG6ImriIUi4ro9j1ONDbG4ySdIN23nwPRvslh8lulHRvipokk7TNEkXHpa+bYeEixyhgv6LGPV4Rz9O8alWu/cBHiK+H+nhFCdEoJNx8qgOWI3NH7CaMuAW3VmOoDQylNTGWYYy82vskq8zXKMhoiZOmnXA72KUb4mk5ntPFwzdfIooeVoiqt1HsB1nVDMV0U6VgiCt9G53YZoWw7EZitTcyVyMGBM9iYT8a1ZifW+JJzue7xtxfYTNOvlX2IPSb4pbiJ+lo6kuND5FAuAfHKiuTnh6ax/Gcf2aC/TXhWQp4MK0CJTn9LkXIoGgxyR0vYH6+RJ4EwlLNo5sJwPuZdx5bex87yFsoQiPJMx54WXI+WkSeVl/hJwRz0eC2o9HfIVn+fRREoyOOc9NQQzmVpXQM+8BXJnCArCqxs9lOqcuyONAK8/xS/YAYkhwYoLX3E4/p+rAmoUEyH8ig89/vO7AorBUFwobE7DXEN35/eRAwvQRJID8qQles51e71TEQvRTFdrjSmyi9Tku2ni/sAT7dyfiHXfEoQ3wmzwOtLybUJ+JTUVZCC10UD+uK7dbkCDYzTPy7JYsLpPYeNCLzxDjnaj0IZ6v36Y4TXeUawNcuzESaOFZxAjrfiSKVDOc+kRLwsaTro/kNgtS3oXpSiQu6lMp3OsSFdxv6MptryI+dw/EKCMqmzI2esNwva0Jm16un2ogQlIGnAG8iqj4b9FFglM/OAMY7M2QiibAhWmJsw44Frg7pfvtiqhEJ+unRxGe+QpDmRnAK5v4++3GupwQ+FnPYr0rTxp9e4nu0ue4UK03jCJsekLHhWm9YjBwEvYkzxb2AqYhhi1HpnTPjtjyo9aVhm4+8JXhuscS3lDibMQa85MU+7aDCtXXgZ/461UvBKpTN1V5fXAXpt/nUd0pXk26Id76IedvE3QSDslphjJLKMzy+TzDtZsjEalC8yziJjEEW7IDK711In6H5BMmOOnRAzEmdByzMD1MVxuhPksytnKfD/wWiZRyM2EMWGqjD6IePDHQ9RsiFsxRmV7gru4FbIG/r0qpfRchZ5odgRtS7NfGSNafSUgoRac0uRax1neytzN9MLCcmkMd8ZwLEaahX/6WAYVHXIYC2yBBHianeN9HdNJPmh2wJRn/K4U7gt9nuH7bIuzaLge2QPyNp6Q4CfxF29O1QqXJqySbA9eJTznJusFtjA513aOQF7oshcbomuGOmg3cpJN9DyQM3qIU7nsJthRnm6I/tnRfHyH5H1sCrfX3tvqzg/5fS/2/Gca6nVSEvl0I3AbsjQSw+CPppNQ6XnfxefbzLlU6UzwfTt+ZbpwmKd2na1xhuiKFSi4vkYHyNmIJ2wZJqD0FW0q3Qhmgu9SksGoAHkPOGZeoAJqLqMPnqvpjof5tfowd9QEU10/zC+BSXRgchgRjWBrwfv2QVGBOcYiTZGEwEmLSyQaNUrpPRV3b4yzsTNeVYAc+qZ/O+mIdhKTySjrw/YlIBKW4QrUbxfVtrYvdgV2w5XpNmhf10xHJW9kXCSu4e8L3GYQYX40M/DxZ3AGXFfHe7yF5fI9B1O6W9hyLJAfPaui895Cz+tDjaqUKszIkLd3werwbXhb3JWucQiWbUrrMQuJ/Vufn7IEEwD8jwXs8DPw95g7+moy3YzniwjIlQ3Wao5PmWJ0sdgSGYcu2Uxu3Ijk2P6qngqvYE2BNprM+sfddusvc23CdLYF7sRn0heYx5Hwv9CalUsdWA71XwyJtjNJKQrHJHXBWzkzrkzHGP4Gfarudg0Q9SmKAxUkO3pzinElG5bQM160KyV/7M+3b0xCjtMUJLCLuTqHuDnyuWoaFGwiDM7G7wfXP6HtVCazRnyE/1WOren4rloYxE5rNrAjTtNxPmusqpkJ/b4rE0G2BnNc1RwxpkjrQvgsxXDoMidEbhz2xm+UPyujupCYtkeD3cQRTE71OI+3fLXScN9Pfk1J5PqR9e5zuBOIIrJ4UJxJWfd751mQick5dM9vPh8Tzc/4D0CWDwjRPpLUzbRBXmKaRMWF1CvcYrivStUjWj2WIcdVS/SzX/1uCnAMsQxzukxjY4xALzn4xrtNYd7wWjiihF8MS6vAk7dc12ndLdEytQM601mn/ztXvfJtQ34KEWDwBOTNfFqNv+1G6ZF2YTtMFbW0RusZiNwbrghzBZIlG5IvKlLQvK+MK0zQsLDdP4R79qcMaayO72KR9l17W3ZH1XNASFL4NckZUKuyKGHZEYWiBq9PqXelmwCkJ1/tV5BztVWP5kyhdqlIqY+ElJJlFXV4Jv8Oe/Hs3JKBDKfdHqZPGgq4irjCdl0IlP87o7rdTgHosRBKJW1xq2hBdBX0k4UMUJkl14oEovG+4T8dAK9dTsMV3DhlIPfROJcs708EUdoz0IfGywwxGLL6zwGryxcqU7jM9rjAdA7wVaMWzFlG93JxCQ3yRkvAqhNnARYZy2xPdWOuiEnsxGiJGIlH43HCfboHqPwdxubAQyoUldA7digyPpyjGKU9jT9nXnuwEc8ibmncV64PphNqVj6aOzFiFTMwTETVJtQl0WYKfRki4vjdTaPB3DWW2JVzy6icMZRpH3GV2pDSDqx8ccedo2Zn+MOCOaiq289OdCvjOTMN1dwncX01Teh8tRDXG+QWS7N46bm/NwPuTRzVvdTCdpGVU9adOe5U8xQe1+PF1JfkgDHGJItyHlWhflQPnB9Y6NEQscUMx1VCmkJivljRyxwd8zqZIUoiofJnRsbcIuDJG+YtI/jzeKZFJKy98Yyx3DvBGhp6j0B1PBTY3k4lIjNqVCYyP6sXaSKKfP/+cwrPJfG6s3xXEd1lKcrdWGehZQ+bK7a27/Kh8keG54lHkqOFCY/mhiJX3XBwXpvWQdxGXiKiWw6cgge4/zkjbF2px2Bc5x4nKaOCphJ91G6Krv7ZA/GMLEXardBHQJ+I9eiKquXEBxpvFb7QQ7ckM1kebicLAAP1aPc4szMj4fDFcn80SQrInYt07GCc35EnNWwn82VCuCWHybfY3lPmawg0qBhL9THABEoAgaZ5GfD+jEiXZ+EPGul0c4Hm7YzMCKWSh9IlxxxPCEK0tkvs3Km8g/r5ZZgXwK+zRdc4mW3maHRemiWLNaHIcyfsBWqKuzIswCVlUe/9kfai1JPkKiT8blV4RdtdPYQs6fjASUi5JhgYcw/OxnZseBJyeYD3KkDRyFm4ukfliHDAqRvm7ECNGx4VpveMbbCq9CiRsWFJZQ05FUo5FZSaF+ZAdgS304IiAbT/BUGZz4KgIu/bXDfdoDvwGyfiTBCdjP6uOstO3CL9rKcxiuBBGIurMqCwg3Dl1CIZgP+KpAP7LxYwL0/qKNWB8FySf6Y4x77894q9kycZTqEXyLw3XXgU8H7DdRyFhHKNyVITvTjDWbTtgfAICtQNwAzbf5JcifPcpY/22RoITdI/5nGOIpoKvOQ5KiRXAITHKD4jRVk4JUVZVlTuXpM0QlaM1sPhc3aVGVRm31R3Lbcb7rkb8fd+u43utEPP+qFyBOD6H5HWix8RdReGWseXAB8AOxvrNQ4zNbidaTOrWwOGI8ZbFsGyxaiqi+F7ehZzLWcfwMCRHbpRoOQN17FvdxRZoO001lrdMVp2wRRuryXBdKFlYh1g8W3a4JyDWxVF4FbiO8OfSddlkfMq/JxZwYVrPGIBNVbbhy/GZTkYPUruTd3skIfe5OgHFcZ6fTmHnL8OAGw2CemfC+/71Me4eL48wkfUCXiNeVJ43ELXrvbqT2xidkShKJyDnrnE0Fu8j4QSjCLYWSALobYz3XAtMQoK0P0jtwSB2VgF4OhI3OU50neuAX8coX0xh2krnDKv18jtIuMEVEctZhGlWeF7HzUJyQF6FadyV/cZYpDvehvrStE24vucBdxbwvWmGXfcrKhDSYDawVYBV8Ib8gWSNgJYAL+rv/Ug+McOfgEsM5S7AZqFeG+8hOVrbIefuSbvOlRMv92QxhSm64ImTvP5G4LIcCdMZwB7YNGUlRx7PTKsZTrKO462RAO1HBxCk4woUpHtiU3G+mGK732EsF+U88/cqGJJiM8TndVAAQTozhuAfSzTDpbrYFUl+PiCAIO1LRpI4x2AqthSB1QzGZnhYqqysB33uwrQAvkEinGS9sxdTeFjAQ4ke1Py7lFe+DyHBM6JyfsQ2KxWH+cNjjMFFhPGBTpqrsRuHZY3rsbsEbYHkTc3LvNuEbCdBcGGaIP8gWd+7EIygcIONEwzXf5d0Q7t9iZwfRaWX7hAL5S2Sc3cJxe+p/Uy2UF4muUTnIRiNLbBDlhmOJJu30AF7ZhrfmbowzTQP665nZQbr9gCFWw3vgs3vb0TKz1SFGL1EpZvh+SYiZ39ZfKGfQWIgJ8GbwKVkL4/lSxSQbaMEeQfxTbZyMskHCski5dhiVLswLWH+gi0iUUjuQsKRFRrY/mrDPb5Bzt2KIUgs/MyofTgqY337JHK2vjjBa/4xYzvAFwkbYL/YjMDuEVBGaajn41JJdOtlF6b1gPsRN4NpRa7HWhWM50Qo0xJbmq1iOdB/jPiDRsUa0vEFYEvEarnY3EK41G/X607wX0V8vsWIxephZCP+bsg57lzs2ai2IVqgjlKVL7lJVO7C9Pt8BRyD+MMVg8mIxWjUHYblrHQd9mhQSTDcUKYCu3psvvbtzdgiMcVlmi54hgS+z2jEt7kY7hQvI9GCbszQOx1SxT8vZn8eUsAOdW0Jz6dl5AgXpv/OLMSxvCMSSSSt3ehwxMjGojqyxIJ9CwmhVyyexRYdZWSMey5F3FB+gF3VbF047El6MWln6i7+ZCTYR2iWIj6v/Si+Zidt7ieepfJPgDb1WCCtzMtAcGFaO3OBA5FsGxN1wkiSZbqSv0oF900xrvU50cLfrUJUn8U2zLmTaA7dVUjUnrjMRs4sD0DOjJcl/FzfqpZhCNA1Zt/G4REkjN0pxAs2sDGW62LsLMTKemQKzzMh4k5tAjY3rKj0xW4RX1e5f5Hs2XqaTCVH5DkCUlR6APsimWMGYQvM8KVOahMRC8x3IwrB2qhAIo20Q84oGiDnVQ02+KzZYJW7gGSd/eOwP+J/Vy0sV+nzrEX81CpV6Fd/Xkj6HUCCFeyudRmALan6J4iV52TkbDZrE0kDxBr6QMSVpj/RfQCn6/O9hoRcnKb9kxabAbvpeFm9kfqX6Riq1M/HpOf21V7fwRast6puUMB7+xp156fdBUm00VivWVXL8xdjTFW3d1mN9l+rY6RUFwIuTFOkO7C37jx20pe8OhvHByosGyLBnsfrxLPSm60kaA/8GIkm1VUXUd30b+/rImgxEqZuivZvKfbt1kgYyZ66OOyBxBherVqTuUhIuHdViM70oeE4Lkwdx3EcJ9g23XEcx3EcF6aO4ziO48LUcRzHcVyYOo7jOI4LU8dxHMdxXJg6juM4TjH4Pyx241RaOchwAAAAAElFTkSuQmCC">
+  <div class="edit">EDITZ</div>
+  <p class="tag">Join the SASUKE EDITZ club. Fill in the form below and become part of the edit crew.</p>
+</header>
+
+<section class="card" id="formCard">
+  <h2>Join the club</h2>
+  <p class="sub">Fields marked <span style="color:var(--red2)">*</span> are required.</p>
+  <form id="f" novalidate>
+    <div class="grid">
+      <div class="f full"><label for="name">Full name <i>*</i></label><input id="name" name="Name" required autocomplete="name" placeholder="Your full name"></div>
+      <div class="f"><label for="age">Age <i>*</i></label><input id="age" name="Age" type="number" inputmode="numeric" min="8" max="99" required placeholder="e.g. 16"></div>
+      <div class="f"><label for="email">Email <i>*</i></label><input id="email" name="Email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+      <div class="f full"><label for="school">School <i>*</i></label><input id="school" name="School" required placeholder="Your school name"></div>
+      <div class="f"><label for="district">District <i>*</i></label><input id="district" name="District" required placeholder="e.g. Colombo"></div>
+      <div class="f"><label for="city">City <i>*</i></label><input id="city" name="City" required placeholder="Your city / town"></div>
+      <div class="f"><label for="phone">Phone number <i>*</i></label><input id="phone" name="Phone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="07X XXX XXXX"></div>
+      <div class="f"><label for="wa">WhatsApp number <i>*</i></label><input id="wa" name="WhatsApp" type="tel" inputmode="tel" required placeholder="07X XXX XXXX"></div>
+      <div class="f"><label for="app">Editing app you use</label>
+        <select id="app" name="Editing app"><option value="">Select…</option><option>CapCut</option><option>Alight Motion</option><option>After Effects</option><option>Premiere Pro</option><option>DaVinci Resolve</option><option>VN</option><option>Other</option><option>None yet</option></select></div>
+      <div class="f"><label for="lvl">Experience level</label>
+        <select id="lvl" name="Level"><option value="">Select…</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div>
+      <div class="f full"><label for="soc">Social media link (TikTok / Instagram / YouTube)</label><input id="soc" name="Social media link" type="url" inputmode="url" placeholder="https://"></div>
+      <div class="f full"><label for="why">Why do you want to join?</label><textarea id="why" name="Message" placeholder="Tell us a little about yourself…"></textarea></div>
+    </div>
+    <div style="margin-top:18px"><button class="btn" type="submit">Submit &amp; join</button></div>
+    <p class="note">After you submit, WhatsApp opens automatically with your details ready to send.</p>
+  </form>
+</section>
+
+<section class="card" id="done">
+  <h2>Almost done ✔</h2>
+  <p class="sub">Tap <b>Send on WhatsApp</b> to deliver your details to the club, then press send in WhatsApp. You can also join our WhatsApp channel for updates.</p>
+  <pre id="sum"></pre>
+  <div class="stack">
+    <a class="btn" id="wasend" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+    <a class="btn alt" id="mail" href="#">Send by Email</a>
+    <button class="btn alt" id="copy" type="button">Copy details</button>
+    <a class="btn alt" href="https://whatsapp.com/channel/0029Vb9LdgqLY6dAF8SH5m1r" target="_blank" rel="noopener">Join WhatsApp channel</a>
+    <button class="btn alt" id="back" type="button">Edit my details</button>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Follow &amp; contact</h2>
+  <p class="sub">Find us on social media.</p>
+  <div class="social">
+    <a class="s" href="https://www.tiktok.com/@4u_nethunn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#fff"><path d="M16.6 2h-3.3v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .8.1V9.1a6.2 6.2 0 1 0 5.4 6.2V8.6a7.4 7.4 0 0 0 4.3 1.4V6.7A4.3 4.3 0 0 1 16.6 2z"/></svg><span>TikTok · @4u_nethunn</span></a>
+    <a class="s" href="https://www.instagram.com/itz.me.nethun" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#ff4757" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#ff4757"/></svg><span>Instagram · itz.me.nethun</span></a>
+    <a class="s" href="https://whatsapp.com/channel/0029Vb9LdgqLY6dAF8SH5m1r" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#25d366"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg><span>WhatsApp Channel</span></a>
+    <a class="s" href="mailto:nimsithanethun91@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg><span>nimsithanethun91@gmail.com</span></a>
+  </div>
+</section>
+<footer>© <span id="y"></span> <b>SASUKE EDITZ</b> · by Nethun</footer>
+</div>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var form=document.getElementById('f'),done=document.getElementById('done'),card=document.getElementById('formCard'),sum=document.getElementById('sum'),text='';
+var TO='nimsithanethun91@gmail.com',WA='94702823016';
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  if(!form.checkValidity()){form.reportValidity();return;}
+  var lines=['SASUKE EDITZ – Join request',''];
+  Array.prototype.forEach.call(form.elements,function(el){
+    if(el.name&&el.value.trim()){lines.push(el.name+': '+el.value.trim());}
+  });
+  text=lines.join('\n');
+  sum.textContent=text;
+  document.getElementById('mail').href='mailto:'+TO+'?subject='+encodeURIComponent('SASUKE EDITZ – Join request')+'&body='+encodeURIComponent(text);
+  document.getElementById('wasend').href='https://wa.me/'+WA+'?text='+encodeURIComponent(text);
+  card.style.display='none';done.style.display='block';
+  done.scrollIntoView({behavior:'smooth',block:'start'});
+  window.location.href=document.getElementById('wasend').href;
+});
+document.getElementById('back').addEventListener('click',function(){done.style.display='none';card.style.display='block';card.scrollIntoView({behavior:'smooth'});});
+document.getElementById('copy').addEventListener('click',function(){
+  var b=this;
+  function ok(){b.textContent='Copied ✔';setTimeout(function(){b.textContent='Copy details';},1800);}
+  try{navigator.clipboard.writeText(text).then(ok,function(){fallback();});}catch(e){fallback();}
+  function fallback(){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(t);}
+});
+</script>
+</body>
+</html>
